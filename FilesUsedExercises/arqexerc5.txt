@@ -1,0 +1,38 @@
+** Método Para Resolver Equação Linear De Primeiro Grau **
+
+Uma *equação de primeiro grau* significa uma equação da forma: [ax + b = 0]
+onde (a ≠ 0).
+
+# Como Resolver uma Equação Linear
+## Passo 1: Identificar os coeficientes da equação
+[ax + b = 0]
+* (a) é o coeficiente de (x)
+* (b) é o termo constante
+Exemplo de estrutura: (3x - 7 = 0), onde (a = 3), (b = -7).
+
+## Passo 2: Isolar o termo que contém (x)
+Mova (b) para o outro lado adicionando ou subtraindo:
+[ax = -b]
+Este passo utiliza a regra: O que você fizer de um lado, você deve fazer do outro.
+
+## Passo 3: Resolver para (x)
+Divida ambos os lados por (a):
+[x = -b/a]
+
+## Passo 4: (Opcional) Verificar a solução
+Substitua (x) de volta na equação original para verificar se ela satisfaz a igualdade.
+
+# Exemplo: Resolva:[ 5x + 3 = 0]
+Passo 1: Identifique
+ (a) e (b): (a = 5), (b = 3)
+Passo 2: Mova o 3 para o outro lado:
+ [5x = -3]
+Passo 3: Divida por 5:
+ [x = -3/5]
+Passo 4: Resultado final:
+ x = -0.6
+Passo 5: Verifique:
+ [5(-0.6) + 3 = 0]
+ [-3 + 3 = 0]
+ [0 = 0]
+Correto!

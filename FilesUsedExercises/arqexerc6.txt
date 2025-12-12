@@ -1,0 +1,13 @@
+# 6. Copy Content from One File to Another
+# -------------------------
+print("\n--- Exercise 6: Copy File Content ---")
+
+source = Path("source.txt")                      # Define path to source file
+backup = Path("backup.txt")                      # Define path to destination file
+
+if source.exists():                              # Check if source file exists
+    content = source.read_text()                 # Read content from source file
+    backup.write_text(content)                   # Write same content into backup file
+    print("File copied to backup.txt")           # Confirm copy
+else:
+    print("source.txt not found.")               # Source file not found message

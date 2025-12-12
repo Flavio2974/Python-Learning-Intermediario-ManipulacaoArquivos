@@ -1,0 +1,64 @@
+# Manipulação Arquivos - Exercícios
+
+# 1. Escreva e Leia um Arquivo de Texto Simples
+	* Crie um arquivo chamado `note.txt`
+	* Escreva o texto `"Python é divertido!"` nele
+	* Em seguida, leia o conteúdo e imprima-o
+		>  Use `pathlib.Path.write_text()` e `.read_text()`
+
+# 2. Verifique se um Arquivo Existe e Leia-o
+	* Peça ao usuário para inserir um nome de arquivo
+	* Verifique se o arquivo existe
+	* Se existir, imprima seu conteúdo
+	* Caso contrário, imprima `"Arquivo não encontrado."`
+		>  Use `Path.exists()`
+		>  Pratique entrada/saída com arquivos
+
+# 3. Anexar a um Arquivo de Log
+	* Crie ou abra um arquivo chamado `log.txt`
+	* Adicione uma linha com a data e hora atuais (use `datetime.datetime.now()`)
+	* Cada vez que você executar o script, uma nova linha com registro de data e hora deverá ser adicionada.
+		> Use `open("log.txt", "a")` ou `Path.open(mode="a")`
+
+# 4. Crie um Diretório e Salve um Arquivo
+	* Verifique se existe uma pasta chamada `reports/` — caso contrário, crie-a.
+	* Dentro dela, crie um arquivo `summary.txt` que contenha `"Relatório de Resumo: OK"`
+		> Use `Path("reports").mkdir(exist_ok=True)`
+
+# 5. Ler um Arquivo Linha por Linha
+	* Ler um arquivo com várias linhas (`data.txt`) linha por linha
+	* Conte e imprima o número de linhas
+	* Imprima também cada linha com um número de linha (`Linha 1: ...`)
+		> Use `.readlines()` ou um loop `for line in file:`
+
+# 6. Copiar conteúdo de um arquivo para outro
+	* Ler conteúdo de `source.txt`
+	* Gravar o mesmo conteúdo em `backup.txt`
+	* Se `backup.txt` existir, sobrescrevê-lo
+		> Use `.read_text()` + `.write_text()` ou manualmente com `open()`
+
+# 7. Encontrar todos os arquivos `.txt` em uma pasta
+	* Em uma determinada pasta (`documents/`), encontrar todos os arquivos `.txt`
+	* Exibir o nome de cada arquivo
+	* Contar quantos Muitos arquivos `.txt` foram encontrados
+		> Use `Path("documents").glob("*.txt")`
+
+# 8. Contagem de palavras de um arquivo
+	* Leia um arquivo `article.txt`
+	* Contagem:
+		* Número de palavras
+		* Número de caracteres
+		* Número de linhas
+		* Imprima um relatório
+			> Use `split()`, `len()` e `for line in file`
+
+# 9. Limpar um arquivo removendo linhas em branco
+	* Leia um arquivo `messy.txt`
+	* Remova todas as linhas em branco
+	* Grave o conteúdo limpo em `cleaned.txt`
+
+# 10. Renomear todos os arquivos `.log` em uma pasta
+	* Dentro de uma pasta `logs/`, encontre todos os arquivos `.log`
+	* Renomeie cada um para adicionar `_backup` no final, como:
+	* `error.log` → `error_backup.log`
+		> Use `.rename()` com `Path.stem` e `Path.suffix`

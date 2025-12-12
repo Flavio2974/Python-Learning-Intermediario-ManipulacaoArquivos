@@ -1,0 +1,18 @@
+# -------------------------
+# 10. Rename All `.log` Files in a Folder
+# -------------------------
+print("\n--- Exercise 10: Rename .log Files ---")
+
+log_folder = Path("logs")                        # Define path to folder containing .log files
+
+if log_folder.exists():                          # Check if folder exists
+    log_files = list(log_folder.glob("*.log"))   # Get list of all .log files
+    for log_file in log_files:                   # Loop through each log file
+        # Create a new filename with '_backup' before the extension
+        new_name = log_file.with_name(log_file.stem + "_backup" + log_file.suffix)
+        log_file.rename(new_name)                # Rename the file
+        print(f"Renamed: {log_file.name} → {new_name.name}")  # Show rename result
+    if not log_files:
+        print("No .log files found to rename.")  # If list was empty
+else:
+    print("logs folder not found.")              # Folder not found message

@@ -1,0 +1,14 @@
+# -------------------------
+# 7. Find All `.txt` Files in a Folder
+# -------------------------
+print("\n--- Exercise 7: List All .txt Files ---")
+
+folder = Path("documents")                       # Define path to 'documents' folder
+
+if folder.exists():                              # Check if folder exists
+    txt_files = list(folder.glob("*.txt"))       # Use glob to find all .txt files
+    for file in txt_files:                       # Loop through each file
+        print("Found:", file.name)               # Print the name of the file (not full path)
+    print(f"Total .txt files: {len(txt_files)}") # Print how many were found
+else:
+    print("Folder 'documents' not found.")       # Folder doesn't exist

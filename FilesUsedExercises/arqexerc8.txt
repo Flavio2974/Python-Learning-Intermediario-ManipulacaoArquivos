@@ -1,0 +1,17 @@
+# -------------------------
+# 8. Word Count from a File
+# -------------------------
+print("\n--- Exercise 8: Word/Char/Line Count ---")
+
+article = Path("article.txt")                    # Define path to file
+
+if article.exists():                             # Check if file exists
+    text = article.read_text()                   # Read file content
+    words = text.split()                         # Split content into words
+    lines = text.splitlines()                    # Split content into lines
+
+    print("Characters:", len(text))              # Print total characters
+    print("Words:", len(words))                  # Print word count
+    print("Lines:", len(lines))                  # Print line count
+else:
+    print("article.txt not found.")              # File not found message
